@@ -1,4 +1,304 @@
 {
+  "2026-11-10": {
+    "jobs": [
+      {
+        "cat": "회계·세무",
+        "title": "세무회계 신입",
+        "company": "이준세무회계사무소",
+        "loc": "부산 사상구",
+        "pay": "연 2,683만 원",
+        "type": "정규직 · 주5일 09:00~18:00",
+        "cond": "신입 · 학력 무관",
+        "deadline": null,
+        "required": [
+          "전산세무 2급",
+          "전산회계 1급"
+        ],
+        "certs": [
+          "기타 회계 관련 자격증"
+        ],
+        "desc": "기장·원천세·4대보험·신고 보조 · 전산세무2급·전산회계1급 필수",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611020018&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "회계·세무·재무",
+        "company": "보생",
+        "loc": "부산 사상구",
+        "pay": "연 3,150만 원~",
+        "type": "주5일 08:00~17:30",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": null,
+        "required": [],
+        "certs": [
+          "전산회계 1급"
+        ],
+        "desc": "전표입력·결산·원천세·부가세 신고·급여 · 전산회계1급 우대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611050004&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "제조업 경리",
+        "company": "영남금속",
+        "loc": "부산 사상구",
+        "pay": "월 280만 원~",
+        "type": "주5일 08:00~18:00 (수습 3개월)",
+        "cond": "신입 · 학력 무관",
+        "deadline": "2026-11-20",
+        "required": [],
+        "certs": [],
+        "desc": "제조업 전표·매입매출 정리 · 초보 가능",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611050034&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "회계일반·사무보조",
+        "company": "삼락열처리",
+        "loc": "부산 강서구",
+        "pay": "연 3,000만~3,500만 원",
+        "type": "주5일 08:00~17:00",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": "2026-11-22",
+        "required": [],
+        "certs": [
+          "전산회계 1급",
+          "전산세무회계"
+        ],
+        "desc": "더존(위하고) 회계·4대보험·총무 · 전산회계1급·전산세무회계 우대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611060045&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "경리사무원",
+        "company": "금진피앤에프",
+        "loc": "부산 강서구",
+        "pay": "월 245만~250만 원",
+        "type": "정규직 · 주5일 08:30~18:00",
+        "cond": "경력 무관 · 고졸~대졸",
+        "deadline": null,
+        "required": [],
+        "certs": [],
+        "desc": "경리업무·이카운트 ERP 관리, 엑셀 · 중식 제공",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJBB002611090001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "회계사무원",
+        "company": "세무법인티유 북부산지점",
+        "loc": "부산 사상구",
+        "pay": "월 215만~220만 원",
+        "type": "주5일 09:00~18:00",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": "2026-11-25",
+        "required": [],
+        "certs": [
+          "전산세무회계"
+        ],
+        "desc": "세무기장·신고 대행 · 전산세무회계 우대, 회계사무실 경험 우대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611040040&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "세무회계 직원",
+        "company": "세무법인 중추 북부산지점",
+        "loc": "부산 사상구",
+        "pay": "연 2,800만 원",
+        "type": "정규직 · 주5일 08:30~17:30",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": "2026-12-03",
+        "required": [],
+        "certs": [],
+        "desc": "신입·경력 모집 · 점심 제공·퇴직연금",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55465646&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "세무담당자",
+        "company": "김병주세무회계사무소",
+        "loc": "부산 동구",
+        "pay": "회사내규에 따름",
+        "type": "정규직 · 주5일",
+        "cond": "신입 · 경력 1년 이상 · 학력 무관",
+        "deadline": "2026-12-02",
+        "required": [],
+        "certs": [],
+        "desc": "신입 지원 가능 · 부산진역 도보 1분",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55455646&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "경리·매출 담당",
+        "company": "풍림",
+        "loc": "부산 강서구",
+        "pay": "연 3,540만 원",
+        "type": "계약직 후 정규직 검토 · 주5일 08:30~17:30",
+        "cond": "경력 무관 · 고졸",
+        "deadline": "2026-12-09",
+        "required": [],
+        "certs": [],
+        "desc": "거래처관리·매출 담당 · 서부산유통지구역 200m",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55519242&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "의료소모품 경리",
+        "company": "현성컴퍼니",
+        "loc": "부산 사상구",
+        "pay": "연 2,800만 원",
+        "type": "정규직 · 주5일 08:00~17:00",
+        "cond": "경력 무관 · 대졸(2~3년)",
+        "deadline": "2026-12-05",
+        "required": [],
+        "certs": [],
+        "desc": "의료소모품 경리 담당",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55491930&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "사무",
+        "title": "수출입 전산 입력",
+        "company": "올데이관세사무소",
+        "loc": "부산 중구",
+        "pay": "월 220만~230만 원",
+        "type": "주5일 09:00~18:00 (협의 가능)",
+        "cond": "신입 · 고졸~대졸",
+        "deadline": null,
+        "required": [],
+        "certs": [],
+        "desc": "수출입 전산 처리·자료 관리 · 엑셀 중급이면 가능, 자격증 무관",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF11272611100002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
+        "title": "사무·배차 보조",
+        "company": "케이익스프레스",
+        "loc": "부산 동구",
+        "pay": "연 2,683만 원",
+        "type": "주5일 09:00~18:00",
+        "cond": "신입 · 학력 무관",
+        "deadline": null,
+        "required": [],
+        "certs": [],
+        "desc": "사무업무 및 배차 보조",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130042611090065&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
+        "title": "사무관리·사무보조",
+        "company": "비씨앤텍",
+        "loc": "부산 강서구",
+        "pay": "연 2,800만 원",
+        "type": "주5일 09:00~18:00 (수습 3개월)",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": null,
+        "required": [],
+        "certs": [],
+        "desc": "계측기 접수·입출고, 택배 발송, 전화응대, 엑셀 · 신입 가능",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611090065&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
+        "title": "영업지원 사무",
+        "company": "중앙해사",
+        "loc": "부산 강서구",
+        "pay": "연 2,850만 원",
+        "type": "주5일 09:00~18:00 (수습 3개월)",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": null,
+        "required": [],
+        "certs": [
+          "ITQ 한글·엑셀"
+        ],
+        "desc": "인보이스·견적·수발주 서류 작성 · 문서작성 우대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611060035&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
+        "title": "영업지원",
+        "company": "에이스유니폼",
+        "loc": "부산 강서구",
+        "pay": "연 2,950만 원",
+        "type": "주5일 08:30~18:00 (월 1회 토요일 반일)",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": null,
+        "required": [],
+        "certs": [
+          "컴퓨터활용능력 2급"
+        ],
+        "desc": "재고관리·문서작성·판매자료 정리 · 이카운트 경험 우대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611050015&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
+        "title": "물류 사무보조",
+        "company": "세광화스너",
+        "loc": "부산 강서구",
+        "pay": "연 3,000만~3,100만 원",
+        "type": "주5일 08:00~18:00",
+        "cond": "경력 무관 · 고졸~대졸(4년)",
+        "deadline": null,
+        "required": [],
+        "certs": [],
+        "desc": "문서·운송표 작성, 출고전표 관리, 엑셀",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611020097&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
+        "title": "총무 사무",
+        "company": "삼화프라스틱",
+        "loc": "부산 강서구",
+        "pay": "월 250만~260만 원",
+        "type": "주5일 08:00~18:00",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": null,
+        "required": [],
+        "certs": [],
+        "desc": "엑셀 사무·자재 확인, 초보 가능 · 통근버스·식사 제공",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611020042&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
+        "title": "자재납품관리 사무보조",
+        "company": "경진산업",
+        "loc": "부산 강서구",
+        "pay": "연 2,900만 원",
+        "type": "정규직 · 주5일 08:30~18:00",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": "2026-12-03",
+        "required": [],
+        "certs": [],
+        "desc": "자재 납품 관리·사무보조 · 점심 제공·칼퇴근",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55464880&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "사무",
+        "title": "감리사무실 사무원",
+        "company": "우성에이치알",
+        "loc": "부산 사상구",
+        "pay": "월 215만 원",
+        "type": "주5일 09:00~18:00",
+        "cond": "경력 무관 · 학력 무관",
+        "deadline": null,
+        "required": [],
+        "certs": [],
+        "desc": "영수증·공문 정리, 문서작성, 전화응대 · 중식 제공",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJAG002611090006&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
+        "title": "해사부 문서관리·사무보조",
+        "company": "수성해운",
+        "loc": "부산 중구",
+        "pay": "월 230만 원",
+        "type": "정규직 · 09:00~18:30",
+        "cond": "경력 무관 · 고졸",
+        "deadline": "2026-12-05",
+        "required": [],
+        "certs": [],
+        "desc": "총무·문서관리 · 퇴직연금·성과급",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55494569&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      }
+    ]
+  },
   "2026-11-03": {
     "jobs": [
       {
