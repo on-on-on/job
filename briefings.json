@@ -13,46 +13,11 @@
         "required": [],
         "certs": [
           "전산세무1급",
-          "TAT 1급"
+          "TAT(세무정보처리) 1급",
+          "전산회계1급"
         ],
         "desc": "기장·증빙 정리, 부가세·원천세 신고 보조, 급여·4대보험 · 전산세무1급 우대 · 중식",
         "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130042611190030&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
-      },
-      {
-        "cat": "회계·세무",
-        "title": "세무회계사무소 회계사무원 신입직원 채용",
-        "company": "세무법인누리안",
-        "loc": "부산 사상구",
-        "pay": "월급 223만원 (상여 별도 8%)",
-        "type": "정규직 · 주5일 09:00~18:00",
-        "cond": "신입 · 대졸(4년)",
-        "deadline": null,
-        "required": [
-          "전산세무2급"
-        ],
-        "certs": [
-          "전산세무1급",
-          "운전면허"
-        ],
-        "desc": "전표처리·결산·법인세/종소세 신고 · 전산세무2급 필수 · 09:00~18:00 · 중식",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611300065&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
-      },
-      {
-        "cat": "회계·세무",
-        "title": "[세무회계 정도] 신입 및 경력직 직원 채용",
-        "company": "세무회계 정도",
-        "loc": "부산 강서구",
-        "pay": "월급 210만원 ~ 250만원",
-        "type": "정규직 · 주5일 09:30~18:00",
-        "cond": "신입·경력 · 학력무관",
-        "deadline": "2026-12-31",
-        "required": [],
-        "certs": [
-          "전산회계1급",
-          "전산세무2급"
-        ],
-        "desc": "기장·결산, 급여·4대보험, 부가세·원천세 신고 · 위하고·세무사랑 · 전산회계1급 우대",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612030006&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       },
       {
         "cat": "회계·세무",
@@ -72,10 +37,60 @@
       },
       {
         "cat": "회계·세무",
-        "title": "케이디로지스틱스(주) 본사 관리,회계 직원 모집",
+        "title": "경영관리팀 회계·세무·재무 신입 채용",
+        "company": "성림글로벌",
+        "loc": "부산 중구",
+        "pay": "연봉 2,800만원",
+        "type": "정규직(수습 3개월) · 주5일 08:30~17:30",
+        "cond": "신입·경력 1~3년 · 대졸(4년)",
+        "deadline": "2026-12-31",
+        "required": [],
+        "certs": [],
+        "desc": "전표 입력·매입매출 증빙, 부가세 신고 자료 준비 · 더존 우대 · 대졸(4년) · 중식",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=233869&infoTypeCd=KOS&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "세무회계사무소 회계사무원 신입직원 채용",
+        "company": "세무법인누리안",
+        "loc": "부산 사상구",
+        "pay": "월급 223만원 (상여 8% 별도)",
+        "type": "정규직 · 주5일 09:00~18:00",
+        "cond": "신입 · 대졸(4년)",
+        "deadline": null,
+        "required": [
+          "전산세무2급"
+        ],
+        "certs": [
+          "전산세무1급",
+          "운전면허"
+        ],
+        "desc": "전표처리·결산·법인세/종소세 신고 · 전산세무2급 필수 · 09:00~18:00 · 중식",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611300065&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "[세무회계 정도] 신입 및 경력직 직원 채용",
+        "company": "세무회계 정도",
+        "loc": "부산 강서구",
+        "pay": "월급 210만~250만원",
+        "type": "정규직(시용 2개월) · 주5일 09:30~18:00",
+        "cond": "신입 또는 세무사무실 경력 1~5년 · 학력무관",
+        "deadline": "2026-12-31",
+        "required": [],
+        "certs": [
+          "전산회계1급",
+          "전산세무2급"
+        ],
+        "desc": "기장·결산, 급여·4대보험, 부가세·원천세 신고 · 위하고·세무사랑 · 전산회계1급 우대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612030006&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "본사 관리,회계 직원 모집",
         "company": "케이디로지스틱스",
         "loc": "부산 강서구",
-        "pay": "월급 230만원 ~ 250만원",
+        "pay": "월급 230만~250만원",
         "type": "정규직 · 주5일 09:00~18:00",
         "cond": "신입 · 학력무관",
         "deadline": null,
@@ -89,7 +104,7 @@
         "title": "경리 분야 전문가를 모집합니다.",
         "company": "동우테크",
         "loc": "부산 사상구",
-        "pay": "월급 216만원 (상여 별도 150%)",
+        "pay": "월급 216만원 (상여 150% 별도)",
         "type": "정규직 · 주5일 09:00~18:00",
         "cond": "경력무관 · 학력무관",
         "deadline": null,
@@ -100,41 +115,35 @@
       },
       {
         "cat": "회계·세무",
-        "title": "현대아이엠(HD현대지게차부산협력업체) 경리회계 사원 채용",
-        "company": "현대아이엠",
+        "title": "회계 경리 사무원(무역업) 정규직 모집",
+        "company": "보성엔지니어링",
+        "loc": "부산 동구",
+        "pay": "연봉 3,600만원",
+        "type": "정규직 · 주5일 08:30~17:30",
+        "cond": "경력무관 · 대졸(4년)",
+        "deadline": "2026-12-18",
+        "required": [],
+        "certs": [],
+        "desc": "무역업체 회계·경리 업무 · 대졸(4년) · 08:30~17:30 · 상여금·식비 지원·퇴직연금",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55676243&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "회계·세무",
+        "title": "경리 사원 모집(ERP경험자 우대)",
+        "company": "가온테크놀러지",
         "loc": "부산 강서구",
-        "pay": "월급 230만원 ~ 250만원",
+        "pay": "연봉 2,590만~2,900만원",
         "type": "정규직 · 주5일 08:30~17:30",
         "cond": "경력무관 · 학력무관",
         "deadline": null,
         "required": [],
-        "certs": [
-          "전산세무회계",
-          "전산회계1급"
-        ],
-        "desc": "이카운트 ERP 전표·회계, 4대보험·퇴직연금 · 전산회계1급 우대 · 08:30~17:30",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232610290076&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+        "certs": [],
+        "desc": "재무·회계 지원, 온라인몰 운영 지원 · 이카운트 ERP 경험 우대 · 08:30~17:30",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611300034&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       },
       {
         "cat": "회계·세무",
-        "title": "경영지원팀 회계사무원 (신입/경력무관) 모집",
-        "company": "녹채원",
-        "loc": "부산 강서구",
-        "pay": "연봉 2,900만원 이상",
-        "type": "정규직 · 주5일 08:30~18:00",
-        "cond": "경력무관 · 학력무관",
-        "deadline": null,
-        "required": [],
-        "certs": [
-          "재경관리사",
-          "전산회계1급"
-        ],
-        "desc": "매입매출 마감·출납·부가세 신고(3인 팀) · 재경관리사·전산회계1급 우대 · 중식",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611100057&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
-      },
-      {
-        "cat": "회계·세무",
-        "title": "(주)지비에스 경리업무 및 영업지원사무",
+        "title": "(주) 지비에스 경리업무 및 영업지원사무 가족 모십니다.",
         "company": "지비에스",
         "loc": "부산 강서구",
         "pay": "월급 230만원 이상",
@@ -145,20 +154,6 @@
         "certs": [],
         "desc": "세금계산서·거래명세서 발행, 거래처 응대 · 수습 6개월(급여 동일) · 08:30~17:30",
         "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612040025&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
-      },
-      {
-        "cat": "회계·세무",
-        "title": "[대저2동] 제조업체 경리 사무원 채용",
-        "company": "금진피앤에프",
-        "loc": "부산 강서구",
-        "pay": "월급 245만원 ~ 250만원",
-        "type": "정규직 · 주5일 08:30~18:00",
-        "cond": "경력무관 · 고졸~대졸",
-        "deadline": null,
-        "required": [],
-        "certs": [],
-        "desc": "경리업무·이카운트 ERP 관리, 엑셀 사용 · 경력자 우대 · 08:30~18:00 · 중식",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJBB002611300001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       },
       {
         "cat": "사무",
@@ -176,64 +171,62 @@
       },
       {
         "cat": "사무",
+        "title": "총무사무원 채용(정규직/신입)",
+        "company": "현대수산사료",
+        "loc": "부산 강서구",
+        "pay": "연봉 3,120만원",
+        "type": "정규직 · 주5일 08:00~17:00",
+        "cond": "신입 · 대졸(2~3년)",
+        "deadline": "2026-12-18",
+        "required": [],
+        "certs": [],
+        "desc": "총무 사무 전반 · 대졸(2~3년) · 08:00~17:00 · 점심·퇴직연금·명절선물",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55770786&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "사무",
+        "title": "업무관리 (사무직) 신입 채용",
+        "company": "코스코쉬핑라인스한국",
+        "loc": "부산 동구",
+        "pay": "회사내규에 따름",
+        "type": "정규직 · 주5일 09:00~18:00",
+        "cond": "신입 · 대졸(4년)",
+        "deadline": "2026-12-11",
+        "required": [],
+        "certs": [],
+        "desc": "해운선사 업무관리 사무 · 대졸(4년), 외국어 성적 제출 · 09:00~18:00 · 상여금",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55658048&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+      },
+      {
+        "cat": "사무",
         "title": "(주)라스텍 무역(영업)사무, A/S 지원 사무직 채용",
         "company": "라스텍",
         "loc": "부산 강서구",
         "pay": "연봉 3,600만원 이상",
-        "type": "정규직 · 주5일 08:00~17:30",
+        "type": "정규직(수습 3개월) · 주5일 08:00~17:30",
         "cond": "신입 · 대졸(4년)",
         "deadline": null,
         "required": [
           "토익 700점 이상"
         ],
         "certs": [],
-        "desc": "해외 고객 A/S·클레임 대응, 무역실무 · 대졸(4년), 토익 700 이상 · 구내식당",
+        "desc": "해외 고객 A/S·클레임 대응, 무역실무 · 대졸(4년), 토익 700 이상 · 통근버스·구내식당",
         "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612070091&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       },
       {
         "cat": "사무",
-        "title": "포워딩 수출입업무 사원 모집",
-        "company": "우주해운항공",
-        "loc": "부산 중구",
-        "pay": "연봉 3,204만원 이상",
-        "type": "정규직 · 주5일 09:00~18:00",
-        "cond": "신입 · 대졸(2~3년)",
-        "deadline": "2027-02-02",
-        "required": [],
-        "certs": [],
-        "desc": "복합화물운송 주선(포워딩) 수출입 사무 · 워드·엑셀 · 성과급·장기근속포상",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF11272612030001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
-      },
-      {
-        "cat": "사무",
-        "title": "사무실 입출고 전산프로그램 및 재고관리 직원 채용",
-        "company": "보림로지스틱스부산냉장",
-        "loc": "부산 서구",
-        "pay": "연봉 2,700만원 ~ 2,900만원",
-        "type": "정규직 · 주5일 08:30~17:30",
-        "cond": "신입 · 학력무관",
-        "deadline": null,
-        "required": [],
-        "certs": [
-          "보세사"
-        ],
-        "desc": "보세창고 입출고 프로그램 입력·재고관리 · 식비 월 30만원 별도 · 08:30~17:30",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130042612010045&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
-      },
-      {
-        "cat": "사무",
-        "title": "선박 의장품 전문 해외영업부 무역사무원 채용 [신입]",
+        "title": "선박 의장품 전문 해외영업부 무역사무원 채용 공고 [신입]",
         "company": "에스텍",
         "loc": "부산 강서구",
-        "pay": "연봉 2,600만원 ~ 2,800만원",
+        "pay": "연봉 2,600만~2,800만원",
         "type": "정규직 · 주5일 08:00~17:00",
         "cond": "신입 · 대졸(4년)",
         "deadline": null,
         "required": [],
         "certs": [
-          "1종보통운전면허"
+          "자동차운전면허1종보통"
         ],
-        "desc": "해외 고객 연락·발주·출하·무역서류 처리 · 영어 우대 · 08:00~17:00 · 중식",
+        "desc": "무역서류 작성·수출입 문서 처리 · 영어 우대 · 08:00~17:00 · 중식",
         "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612070093&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       },
       {
@@ -282,31 +275,35 @@
       },
       {
         "cat": "사무",
+        "title": "부산광역시노인건강센터 사무원 모집(증원)",
+        "company": "부산광역시노인건강센터",
+        "loc": "부산 사상구",
+        "pay": "월급 215만원",
+        "type": "정규직 · 주5일 09:00~18:00 (월 1~2회 당직)",
+        "cond": "경력무관 · 학력무관",
+        "deadline": "2026-12-20",
+        "required": [
+          "자동차운전면허"
+        ],
+        "certs": [
+          "사회복지사"
+        ],
+        "desc": "전화응대·공문서·물품 관리, 은행 외근 · 운전면허 필수 · 월 1~2회 당직(수당)",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612070040&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      },
+      {
+        "cat": "사무",
         "title": "건축자재(타일,위생도기) 유통 사무보조 채용",
         "company": "케이씨씨세라믹",
         "loc": "부산 강서구",
         "pay": "연봉 3,200만원",
-        "type": "정규직 · 주5일(월~금)",
+        "type": "정규직 · 주5일",
         "cond": "경력무관 · 대졸(2~3년)",
         "deadline": "2027-01-31",
         "required": [],
         "certs": [],
         "desc": "타일·위생도기 유통 사무보조 · 운전가능자 우대 · 주5일 · 점심·상여금",
         "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55728423&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
-      },
-      {
-        "cat": "사무",
-        "title": "사무 보조 사원 모집",
-        "company": "비전옵티칼",
-        "loc": "부산 서구",
-        "pay": "월급 215만원",
-        "type": "정규직 · 주5일 09:00~18:00",
-        "cond": "경력무관 · 학력무관",
-        "deadline": null,
-        "required": [],
-        "certs": [],
-        "desc": "전화응대·경리 업무·재고 입출고 확인 · 09:00~18:00 · 주5일",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130042611020070&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       }
     ]
   },
