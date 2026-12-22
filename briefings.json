@@ -55,20 +55,20 @@
       },
       {
         "cat": "회계·세무",
-        "title": "제조업 단순경리사무보조업무 모집",
-        "company": "영남공업사",
-        "loc": "부산 사상구",
-        "pay": "월급 260만원 이상",
-        "type": "정규직 · 주5일 08:00~18:00",
-        "cond": "신입 · 학력무관",
-        "deadline": "2026-12-23",
+        "title": "[세무회계 정도] 신입 및 경력직 직원 채용",
+        "company": "세무회계 정도",
+        "loc": "부산 강서구",
+        "pay": "월급 210만~250만원",
+        "type": "정규직 · 주5일 09:30~18:00",
+        "cond": "신입·경력 · 학력무관",
+        "deadline": "2026-12-31",
         "required": [],
         "certs": [
           "전산회계1급",
-          "전산세무1급"
+          "전산세무2급"
         ],
-        "desc": "단순 경리사무 보조 · 초보자 가능 · 전산회계1급 우대 · 08:00~18:00 · 중식",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612090050&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+        "desc": "기장·결산, 급여·4대보험, 부가세·원천세 · 전산회계1급 우대 · 중식",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612030006&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       },
       {
         "cat": "회계·세무",
@@ -176,17 +176,19 @@
       },
       {
         "cat": "사무",
-        "title": "영업지원, 사무보조 구인",
-        "company": "엠에스티솔루션",
+        "title": "수출입 통관 업무담당 사원모집",
+        "company": "항도에스티",
         "loc": "부산 강서구",
-        "pay": "연봉 3,300만원 이상",
+        "pay": "연봉 3,200만~3,400만원",
         "type": "정규직 · 주5일 08:30~18:00",
-        "cond": "신입 · 학력무관",
-        "deadline": "2026-12-24",
+        "cond": "경력무관 · 학력무관",
+        "deadline": "2026-12-31",
         "required": [],
-        "certs": [],
-        "desc": "견적·전산 관리, 문서 작성, 메일·전화 응대 · 24일 낮 12시 마감 · 08:30~18:00",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611130054&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+        "certs": [
+          "자동차운전면허"
+        ],
+        "desc": "통관·관세 서류 작성, 발주 납기 관리 · 영어·운전 우대 · 08:30~18:00 · 중식",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612150014&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       },
       {
         "cat": "사무",
@@ -207,19 +209,19 @@
       },
       {
         "cat": "사무",
-        "title": "제조업 사무 관리(자재/구매/생관) 신입채용",
-        "company": "우진",
+        "title": "사무관리 및 사무보조 담당자를 모집합니다.",
+        "company": "비씨앤텍",
         "loc": "부산 강서구",
-        "pay": "연봉 3,000만~3,100만원",
-        "type": "정규직 · 주5일 08:00~18:00(연장 1시간 포함)",
-        "cond": "신입 · 학력무관",
-        "deadline": "2026-12-25",
-        "required": [],
-        "certs": [
-          "운전면허"
+        "pay": "연봉 2,800만원",
+        "type": "정규직(수습 3개월, 급여 90%) · 주5일 09:00~18:00",
+        "cond": "경력무관 · 학력무관",
+        "deadline": null,
+        "required": [
+          "엑셀 활용"
         ],
-        "desc": "재고·발주·납기 관리, 마감·결제 사무 · 08:00~18:00 · 중식",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232612080014&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+        "certs": [],
+        "desc": "계측기 접수·입출고, 전화응대 · 엑셀 가능자 · 수습 3개월 급여 90% · 중식",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130232611090065&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       },
       {
         "cat": "사무",
